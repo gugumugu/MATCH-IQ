@@ -1,0 +1,13 @@
+title,company,location,description
+AI Engineering Intern,Demo AI Lab,Gurugram,"Python, FastAPI, LLMs, RAG, embeddings, semantic search, PostgreSQL, Git"
+Backend Developer,Demo Backend Studio,Noida,"Python, FastAPI, REST APIs, SQL, PostgreSQL, Docker, Git"
+Frontend Developer,Demo Web Studio,Remote,"JavaScript, TypeScript, React, HTML, CSS, Git"
+Embedded Engineer,Demo Robotics Lab,Noida,"Embedded systems, embedded C, Python, Linux, MQTT, Edge AI"
+Data Analyst,Demo Analytics,Delhi,"Python, SQL, Pandas, Excel, Power BI, Tableau"
+ML Engineer,Demo ML Lab,Bengaluru,"Python, PyTorch, TensorFlow, NumPy, machine learning, Docker"
+AI Search Engineer,Demo Search Lab,Gurugram,"Python, embeddings, vector search, FAISS, pgvector, semantic search, RAG"
+DevOps Engineer,Demo Cloud Studio,Remote,"Linux, Docker, Kubernetes, AWS, CI/CD, Git"
+Full Stack Engineer,Demo Product Studio,Noida,"React, Node.js, JavaScript, PostgreSQL, REST APIs, Git"
+Computer Vision Engineer,Demo Vision Lab,Delhi,"Python, OpenCV, PyTorch, NumPy, Edge AI"
+Mobile Backend Engineer,Demo Mobile Studio,Remote,"Firebase, SQLite, REST APIs, Java, Git"
+AI Agent Developer,Demo Agent Lab,Gurugram,"Python, LangChain, LangGraph, LLMs, RAG, FastAPI, Pytest"
